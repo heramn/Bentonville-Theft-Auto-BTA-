@@ -1,4 +1,4 @@
-import{b as p,H as T,ap as w,aX as F,L as c,u as M,y as m,W as L,aY as P,z as R,Q as U,d as C,M as W,a as A,a8 as B}from"./three-CaqxQ9h4.js";import{aW as n,aX as b,aY as S}from"./regional-art-N6IwErRu.js";import{d as g}from"./index-CsPs9_Mq.js";import"./world-map-ckbULxEt.js";import"./interior-art-CzL3fahK.js";import"./rapier-CKC5f6tm.js";const _=[0,1,4,5,3,2],z=2.5,D=30,G=20,H=40,V=.15,X=`
+import{b as p,H as T,ap as w,aX as F,L as c,u as M,y as m,W as L,aY as P,z as R,Q as U,d as C,M as W,a as A,a8 as B}from"./three-CaqxQ9h4.js";import{aW as n,aX as b,aY as S}from"./regional-art-N6IwErRu.js";import{d as g}from"./index-nyuhnAnp.js";import"./world-map-ckbULxEt.js";import"./interior-art-CzL3fahK.js";import"./rapier-CKC5f6tm.js";const _=[0,1,4,5,3,2],z=2.5,D=30,G=20,H=40,V=.15,X=`
 varying vec2 vUv;
 void main(){vUv=position.xy*.5+.5;gl_Position=vec4(position.xy,0.,1.);}`,Y=`
 uniform sampler2D face;
